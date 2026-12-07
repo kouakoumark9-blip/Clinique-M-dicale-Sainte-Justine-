@@ -817,6 +817,12 @@ footer .copy{margin:14px 0 0;padding-top:10px;font-size:.8rem}
 .area .aicon{width:72px;height:72px}
 .nav .dd-menu .aicon{width:32px;height:32px}
 .aicon.big{width:84px;height:84px}
+/* Sans barre supérieure : en-tête collé en haut */
+.home .header{top:0}
+.slide{background-position:45% 76px;padding-top:443px}
+.slide[data-i="1"]{background-position:45% 76px}
+@media (min-width:640px){.slide,.slide[data-i="1"]{padding-top:543px}}
+@media (min-width:900px){.slide,.slide[data-i="1"]{padding-top:136px;min-height:max(656px,calc(44.5vw + 76px))}}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
