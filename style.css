@@ -627,6 +627,14 @@ h1,h2,h3{letter-spacing:-.01em}
 #localisation .mapbox{min-height:0}
 #localisation .mapbox figure .mapimg{flex:none;height:170px;min-height:0}
 @media (min-width:900px){#localisation .mapbox{min-height:0}#localisation .mapbox figure .mapimg{height:310px}}
+/* Bloc mère-enfant */
+.duo{padding:56px 0}
+.duo .wrap{display:grid;gap:28px;align-items:center}
+.duo-img img{display:block;width:100%;height:auto;border-radius:8px;max-height:560px;object-fit:cover;object-position:50% 25%}
+.duo-txt{display:grid;gap:14px;justify-items:start}
+.duo-txt h2{font-size:clamp(1.7rem,4.6vw,2.4rem);font-weight:800;letter-spacing:-.02em}
+.duo-txt p{color:var(--muted);font-size:1.05rem;max-width:34em}
+@media (min-width:900px){.duo{padding:80px 0}.duo .wrap{grid-template-columns:.9fr 1.1fr;gap:64px}.duo-img img{max-height:600px}}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
