@@ -606,6 +606,7 @@ h1,h2,h3{letter-spacing:-.01em}
   .slide{padding-top:173px}
   .dots{top:auto;bottom:128px}
 }
+@media (min-width:900px){.slide{background:linear-gradient(rgba(6,28,48,.4),rgba(6,28,48,.4)),var(--bg) 60% 25%/cover no-repeat var(--blue)}}
 
 .map{display:flex;flex-direction:column}
 .mapimg{display:block;flex:1;min-height:0}
