@@ -93,4 +93,28 @@
       var el=$('#'+id); el.addEventListener('input',function(){el.closest('.field').classList.remove('bad')});
     });
   }
+
+
+  // Effets au défilement : apparition progressive + barre de progression
+  (function(){
+    var root=document.documentElement;
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var bar=document.createElement('div');bar.className='scroll-bar';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+    var tick=false;
+    function prog(){tick=false;var h=document.documentElement.scrollHeight-window.innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,window.scrollY/h):0)+')'}
+    window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(prog)}},{passive:true});prog();
+    if(reduce||!('IntersectionObserver' in window))return;
+    var sel='.sec-head,.care4>div,.areas .area,.steps-list li,.svc,.cc,.rev,.ab-list li,.ab-txt,.faq details,.duo-img,.duo-txt,.wbox,.wart,.sv-content,.sv-side,.partner,.cards3>*,.mapbox,.cta-band .wrap,.infostrip .wrap,.more,.checks li,.page-head .wrap';
+    var els=$$(sel).filter(function(e){return !e.closest('.hero2')&&!e.closest('.header')});
+    var groups=new Map();
+    els.forEach(function(e){
+      var p=e.parentNode,n=groups.get(p)||0;groups.set(p,n+1);
+      e.classList.add('rv');e.style.setProperty('--d',Math.min(n,6)*80+'ms');
+    });
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(en){
+      en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}});
+    },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  })();
 })();
