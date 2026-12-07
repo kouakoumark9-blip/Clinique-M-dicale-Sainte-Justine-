@@ -1,0 +1,75 @@
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  // Current page in the menu
+  var file=(location.pathname.split('/').pop()||'index.html');
+  $$('.nav a,.drawer a.lnk').forEach(function(a){
+    var h=a.getAttribute('href')||'';
+    if(h===file||(file===''&&h==='index.html')){a.setAttribute('aria-current','page')}
+  });
+
+  // Mobile menu
+  var btn=$('#menuBtn'),drawer=$('#drawer'),icon=$('#menuIcon use');
+  function setMenu(open){
+    drawer.classList.toggle('open',open);
+    btn.setAttribute('aria-expanded',open);
+    btn.setAttribute('aria-label',open?'Fermer le menu':'Ouvrir le menu');
+    icon.setAttribute('href',open?'#i-close':'#i-menu');
+  }
+  if(btn){btn.addEventListener('click',function(){setMenu(!drawer.classList.contains('open'))});}
+
+  // Carousel
+  var car=$('#car');
+  if(car){
+    var step=function(dir){
+      var card=car.querySelector('.rev');
+      var w=card?card.getBoundingClientRect().width+16:300;
+      car.scrollBy({left:dir*w,behavior:'smooth'});
+    };
+    $('#prev').addEventListener('click',function(){step(-1)});
+    $('#next').addEventListener('click',function(){step(1)});
+    car.addEventListener('keydown',function(e){
+      if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}
+      if(e.key==='ArrowRight'){e.preventDefault();step(1)}
+    });
+  }
+
+  var d=new Date(),p=function(n){return String(n).padStart(2,'0')};
+  var y=$('#year'); if(y) y.textContent=d.getFullYear();
+
+  // Appointment form
+  var form=$('#rdvForm');
+  if(form){
+    var spec=$('#spec'),result=$('#result');
+    $('#date').min=d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());
+    try{
+      var want=new URLSearchParams(location.search).get('spec');
+      if(want){for(var i=0;i<spec.options.length;i++){if(spec.options[i].text===want){spec.selectedIndex=i;break;}}}
+    }catch(e){}
+    var fr=function(iso){var x=iso.split('-');return x[2]+'/'+x[1]+'/'+x[0]};
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var nom=$('#nom').value.trim(),tel=$('#tel').value.trim(),sp=spec.value,as=$('#assur').value,dt=$('#date').value;
+      var okNom=nom.length>1,okTel=tel.replace(/\D/g,'').length>=8,okSp=!!sp;
+      $('#f-nom').classList.toggle('bad',!okNom);
+      $('#f-tel').classList.toggle('bad',!okTel);
+      $('#f-spec').classList.toggle('bad',!okSp);
+      if(!(okNom&&okTel&&okSp)){
+        var first=form.querySelector('.bad input,.bad select'); if(first) first.focus();
+        result.classList.remove('show');
+        return;
+      }
+      var lines=['Bonjour CMSJ, je souhaite un rendez-vous.','Nom : '+nom,'Téléphone : '+tel,'Spécialité : '+sp,'Assurance : '+(as||'Aucune / non précisée')];
+      if(dt) lines.push('Date souhaitée : '+fr(dt));
+      var msg=lines.join('\n');
+      $('#summary').textContent=msg;
+      $('#waSend').setAttribute('href','https://wa.me/2250546433386?text='+encodeURIComponent(msg));
+      result.classList.add('show');
+      result.scrollIntoView({behavior:'smooth',block:'nearest'});
+    });
+    ['nom','tel','spec'].forEach(function(id){
+      var el=$('#'+id); el.addEventListener('input',function(){el.closest('.field').classList.remove('bad')});
+    });
+  }
+})();
