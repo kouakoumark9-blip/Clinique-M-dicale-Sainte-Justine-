@@ -607,6 +607,15 @@ h1,h2,h3{letter-spacing:-.01em}
   .dots{top:auto;bottom:128px}
 }
 @media (min-width:900px){.slide{background:linear-gradient(rgba(6,28,48,.4),rgba(6,28,48,.4)),var(--bg) 60% 25%/cover no-repeat var(--blue)}}
+/* Hero titre: grand, sobre, lisible */
+.hero2 h1.slide-title{font-weight:800;letter-spacing:-.025em;line-height:1.04;font-size:clamp(3.1rem,13vw,3.9rem);max-width:12em;text-shadow:none;position:relative;padding-top:22px}
+.slide-title::before{content:"";position:absolute;top:0;left:0;width:64px;height:4px;background:#2A9D8F}
+@media (min-width:900px){
+  .slide{background:linear-gradient(90deg,rgba(6,28,48,.78) 0%,rgba(6,28,48,.5) 45%,rgba(6,28,48,.12) 75%),var(--bg) 60% 25%/cover no-repeat var(--blue)}
+  .slide .hero-copy{max-width:none}
+  .hero2 h1.slide-title{font-size:clamp(4rem,6.2vw,6rem);max-width:9.6em;padding-top:28px}
+  .slide-title::before{width:84px;height:5px}
+}
 
 .map{display:flex;flex-direction:column}
 .mapimg{display:block;flex:1;min-height:0}
