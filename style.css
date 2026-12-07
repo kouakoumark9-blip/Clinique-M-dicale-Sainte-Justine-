@@ -635,6 +635,19 @@ h1,h2,h3{letter-spacing:-.01em}
 .duo-txt h2{font-size:clamp(1.7rem,4.6vw,2.4rem);font-weight:800;letter-spacing:-.02em}
 .duo-txt p{color:var(--muted);font-size:1.05rem;max-width:34em}
 @media (min-width:900px){.duo{padding:80px 0}.duo .wrap{grid-template-columns:.9fr 1.1fr;gap:64px}.duo-img img{max-height:600px}}
+/* Finitions */
+.svc .ico,.svc.feature .ico,.svc.big .ico{background:#fff!important;width:60px;height:60px;display:grid;place-items:center;border:1px solid var(--line)}
+.svc .ico .aicon{width:40px;height:40px}
+.welcome .wbox{align-content:center;justify-items:start;align-items:start}
+.welcome .wbox .btn{width:auto;justify-self:start;margin-top:6px}
+.assur-band{padding:56px 0;background:#fff}
+.assur-band .wrap{display:grid;gap:28px;align-items:center}
+.ab-txt{display:grid;gap:12px;justify-items:start}
+.ab-txt h2{font-size:clamp(1.6rem,4.4vw,2.2rem);font-weight:800;letter-spacing:-.02em}
+.ab-txt p{color:var(--muted)}
+.ab-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ab-list li{border:1px solid var(--line);border-radius:8px;padding:22px 16px;text-align:center;font-weight:700;color:var(--blue);background:var(--bg-alt)}
+@media (min-width:900px){.assur-band{padding:72px 0}.assur-band .wrap{grid-template-columns:1fr 1fr;gap:64px}}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
