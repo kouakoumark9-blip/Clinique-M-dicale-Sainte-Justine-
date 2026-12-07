@@ -131,9 +131,13 @@
 
 
 <main id="contenu">
-<section class="hero2"><div class="wrap hero-grid"><div class="hero-copy">
-<h1>L'excellence médicale au service de tous</h1>
-</div></section>
+<section class="hero2 slider" aria-roledescription="carrousel" aria-label="À la une">
+<div class="slides">
+<div class="slide is-active" data-i="0" style="--bg:url(images/hero-bg.webp)"><div class="wrap hero-grid"><div class="hero-copy"><h1 class="slide-title">L'excellence médicale au service de tous</h1></div></div></div>
+<div class="slide" data-i="1" style="--bg:url(images/hero-2.webp)" aria-hidden="true"><div class="wrap hero-grid"><div class="hero-copy"><h2 class="slide-title">Un accueil attentif, de l'enfant aux aînés</h2></div></div></div>
+</div>
+<div class="dots" role="group" aria-label="Choisir une diapositive"><button type="button" class="dot-btn is-active" data-go="0" aria-label="Diapositive 1"></button><button type="button" class="dot-btn" data-go="1" aria-label="Diapositive 2"></button></div>
+</section>
 <section class="infostrip"><div class="wrap"><div class="infocard">
 <div class="ic1"><h2>Horaires</h2><ul class="hours"><li><b>Urgences</b><span>24h/24 - 7j/7</span></li><li><b>Permanence des soins</b><span>24h/24 - 7j/7</span></li><li><b>Consultations</b><span>Sur rendez-vous</span></li></ul></div>
 <div class="ic1"><h2>Rendez-vous</h2><p>Choisissez une spécialité, laissez vos coordonnées : l'accueil vous recontacte pour confirmer l'horaire.</p><a class="btn btn-outline btn-sm" href="rendez-vous.html"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Prendre rendez-vous</a></div>
