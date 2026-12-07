@@ -368,3 +368,37 @@ nav a[aria-current="page"],.drawer a[aria-current="page"]{color:var(--blue);back
 .svc h3,.area,.care4 h3,.cc h3{font-weight:700}
 section{padding:72px 0}
 @media (min-width:900px){section{padding:104px 0}}
+
+/* Sober corporate pass: flat colours, square-ish corners, no glow or motion */
+:root{--radius:8px;--shadow:none}
+.header{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff}
+.dot{animation:none;box-shadow:none}
+.btn{border-radius:4px;box-shadow:none;transition:background .15s,border-color .15s,color .15s}
+.btn:hover{transform:none}
+.btn-blue,.btn-red,.btn-mint{box-shadow:none}
+.badge,.chip,.kicker,.urg-pill,.rev .theme{border-radius:4px}
+.menu-btn{border-radius:6px}
+.svc,.partner,.rev,.cc,.panel,.note,.result,.form-card,.info-card{border-radius:8px}
+.svc:hover{transform:none;box-shadow:none;border-color:var(--blue)}
+.svc .ico{border-radius:8px}
+.form-card,.info-card{box-shadow:none}
+.hero2{background:var(--blue)}
+.hero2::after,.hero-art{display:none!important}
+.hero-grid{display:block!important}
+.hero2 h1{letter-spacing:-.015em;max-width:19em}
+.hero2 h1 em{color:inherit}
+h1,h2,h3{letter-spacing:-.01em}
+.infocard{border-radius:4px;box-shadow:0 2px 14px rgba(10,53,89,.12);border-image:none;border-bottom:4px solid var(--blue)}
+.welcome{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.wart{display:none}
+.welcome .wrap{grid-template-columns:1fr!important}
+.wbox{border-radius:4px;max-width:760px;background:var(--blue)}
+.area{border-radius:8px}
+.area:hover{transform:none}
+.area .ai{border-radius:8px;background:#fff;border:1px solid var(--line);width:64px;height:64px}
+.page-head{background:var(--bg-alt);border-bottom:1px solid var(--line);padding-bottom:32px}
+.cta-band{background:var(--blue-deep)}
+.band::before{display:none}
+.fab a{box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.sec-head.line h2::after{background:var(--blue)}
+.map{border-radius:8px}
