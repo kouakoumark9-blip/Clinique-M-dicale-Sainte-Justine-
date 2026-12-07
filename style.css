@@ -624,9 +624,9 @@ h1,h2,h3{letter-spacing:-.01em}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* Carte pleine largeur */
 #localisation .loc-grid{display:block}
-#localisation .mapbox{min-height:340px}
-#localisation .mapbox figure .mapimg{min-height:340px}
-@media (min-width:900px){#localisation .mapbox{min-height:620px}}
+#localisation .mapbox{min-height:0}
+#localisation .mapbox figure .mapimg{flex:none;height:170px;min-height:0}
+@media (min-width:900px){#localisation .mapbox{min-height:0}#localisation .mapbox figure .mapimg{height:310px}}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
