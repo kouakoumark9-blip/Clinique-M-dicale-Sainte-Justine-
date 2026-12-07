@@ -59,18 +59,6 @@
   var d=new Date(),p=function(n){return String(n).padStart(2,'0')};
   var y=$('#year'); if(y) y.textContent=d.getFullYear();
 
-  // Live Google map (skipped in the sandboxed preview, where frames are blocked)
-  var mb=$('#mapbox');
-  if(mb && !/claude/i.test(location.hostname)){
-    var fr0=document.createElement('iframe');
-    fr0.title='Carte : Clinique Médicale Sainte Justine, Angré, Cocody';
-    fr0.loading='lazy';
-    fr0.referrerPolicy='no-referrer-when-downgrade';
-    fr0.src='https://maps.google.com/maps?q=Clinique+M%C3%A9dicale+Sainte+Justine+Angr%C3%A9+Abidjan&output=embed';
-    mb.appendChild(fr0);
-    mb.classList.add('live');
-  }
-
   // Appointment form
   var form=$('#rdvForm');
   if(form){
