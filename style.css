@@ -759,6 +759,28 @@ html.js .areas .area.in .aicon,html.js .care4 .rv.in .ci,html.js .steps-list .rv
 .sv-list a:hover{background:var(--bg-alt);color:var(--blue);border-left-color:var(--blue)}
 .sv-list a[aria-current="page"]{background:var(--bg-alt);color:var(--blue);border-left-color:var(--blue)}
 @media (min-width:1000px){.sp-grid{display:flex;flex-wrap:wrap;justify-content:center}.sp-col{width:calc((100% - 60px)/3)}}
+/* Cartes spécialités : style carte blanche, médaillon d'icône, onglet "Plus d'info" */
+.sp-head{background:#EEF7FD;padding:64px 0 24px}
+.sp-head h1{color:#002347}
+.sp-head p{color:#434343}
+.sp-grid-sec{background:#EEF7FD;padding:30px 0 90px}
+.sp-grid{gap:44px 30px}
+.sp-col{gap:0}
+.sp-card{position:relative;overflow:hidden;align-items:flex-start;text-align:left;gap:0;padding:30px 28px 30px;border:0;border-radius:0;box-shadow:0 6px 22px rgba(0,35,71,.06);min-height:250px}
+.sp-card:hover{box-shadow:0 14px 34px rgba(0,35,71,.14);border-color:transparent}
+.sp-card::before{content:"";position:absolute;top:-78px;right:-78px;width:220px;height:220px;border-radius:50%;background:#F7F8F9;transition:background .3s ease}
+.sp-ic{position:absolute;top:20px;right:22px;width:64px;height:64px;background:none;border-radius:0;z-index:1}
+.sp-ic .aicon{width:54px;height:54px;transition:filter .3s ease,transform .3s ease}
+.sp-card:hover::before{background:#2461A5}
+.sp-card:hover .sp-ic .aicon{filter:brightness(0) invert(1);transform:scale(1.06)}
+.sp-data{display:block;width:100%;box-sizing:border-box;position:relative;z-index:2}
+.sp-title{display:block;font-size:1.3rem;font-weight:400;color:#2461A5;line-height:1.25;margin:0}
+.sp-sub{display:block;font-size:1.3rem;font-weight:400;line-height:1.25;letter-spacing:0;text-transform:none;color:#1d2b3a;margin:0}
+.sp-title,.sp-sub{padding-right:76px}
+.sp-sub::after{content:"";display:block;width:28px;height:2px;background:#2461A5;margin:18px 0 16px}
+.sp-txt{font-size:.93rem;line-height:1.9;color:#1d2b3a;margin:0;padding-right:0}
+.sp-btn{align-self:flex-start;border-radius:0 0 4px 4px;background:#EDEDED;color:#666;padding:14px 20px;font-weight:400;font-size:.95rem;box-shadow:0 6px 14px rgba(0,35,71,.06)}
+.sp-btn:hover{background:#2461A5;color:#fff}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
