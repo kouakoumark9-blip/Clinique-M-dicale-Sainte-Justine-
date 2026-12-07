@@ -797,6 +797,7 @@ html.js .areas .area.in .aicon,html.js .care4 .rv.in .ci,html.js .steps-list .rv
 @media (min-width:900px){.duo-rev .wrap{grid-template-columns:1.1fr .9fr}.duo-rev .duo-img{order:2}.duo-rev .duo-txt{order:1}}
 .duo-rev .duo-img img{max-height:460px;object-position:50% 50%}
 .duo-rev.alt{background:var(--bg-alt)}
+.duo-card .duo-img img{max-height:480px;object-position:50% 50%}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
