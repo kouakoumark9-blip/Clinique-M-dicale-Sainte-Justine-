@@ -526,3 +526,22 @@ h1,h2,h3{letter-spacing:-.01em}
   .hero2 .wrap{max-width:none;padding-left:max(24px,6vw)}
   .hero2 h1{font-size:2.9rem}
 }
+
+/* Bigger hero type */
+.hero2 h1{font-size:clamp(2.7rem,11vw,3.4rem);line-height:1.06;max-width:8em}
+.hero2 .btn{padding:17px 28px;font-size:1.08rem}
+@media (min-width:900px){
+  .hero2 h1{font-size:clamp(3rem,4.4vw,4.2rem);max-width:7.6em}
+  .hero2 .btn{padding:19px 34px;font-size:1.15rem}
+}
+/* Location */
+.loc-grid{display:grid;gap:28px}
+.loc-info ul{display:grid;gap:18px;margin-bottom:24px}
+.loc-info li{display:flex;gap:14px;align-items:flex-start}
+.loc-info .ib{width:40px;height:40px;border-radius:8px;background:var(--mint-soft);color:var(--mint-ink);display:grid;place-items:center;flex:none}
+.loc-info li b{display:block}
+.loc-info li span:not(.ib){color:var(--muted);font-size:.93rem}
+.mapbox{position:relative;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#EDF3F8;min-height:320px}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#EDF3F8}
+.mapbox.live figure{visibility:hidden}
+@media (min-width:900px){.loc-grid{grid-template-columns:.85fr 1.15fr;align-items:stretch}.mapbox{min-height:420px}}
