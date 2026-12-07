@@ -442,3 +442,30 @@ h1,h2,h3{letter-spacing:-.01em}
   .hero-art{margin-top:0}
   .hero-art img{height:420px;object-position:center 45%}
 }
+
+/* Hero: full-width photo with a flat dark-blue veil */
+.hero2{background:linear-gradient(rgba(10,53,89,.68),rgba(10,53,89,.68)),url(images/hero-bg.webp) 68% center/cover no-repeat}
+.hero-art{display:none!important}
+.hero-grid{display:block!important}
+.hero2 .wrap{max-width:1180px}
+@media (min-width:900px){.hero2{background-position:center 30%}}
+/* Welcome block with photo */
+.wart{display:none!important}
+@media (min-width:900px){
+  .wart{display:block!important}
+  .welcome .wrap{grid-template-columns:1.15fr .85fr!important;align-items:stretch}
+  .wart img{display:block;width:100%;height:100%;min-height:340px;object-fit:cover;border-radius:4px}
+  .wbox{max-width:none}
+}
+
+/* Hero: text on flat blue, photo beside it so faces stay clear */
+.hero2{background:var(--blue)}
+.hero-art{display:block!important;margin-top:28px}
+.hero-art img{display:block;width:100%;height:230px;object-fit:cover;object-position:62% 30%;border-radius:4px}
+.hero-grid{display:block!important}
+@media (min-width:900px){
+  .hero-grid{display:grid!important;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .hero-art{margin-top:0}
+  .hero-art img{height:430px;object-position:55% center}
+  .hero2 h1{font-size:clamp(2.1rem,3.6vw,3.1rem)}
+}
