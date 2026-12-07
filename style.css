@@ -621,6 +621,7 @@ h1,h2,h3{letter-spacing:-.01em}
   #localisation .loc-info{padding:72px max(24px,calc((100vw - 1180px)/2)) 72px max(24px,calc((100vw - 1180px)/2));padding-right:56px}
   #localisation .mapbox{min-height:560px}
 }
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
