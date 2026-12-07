@@ -809,6 +809,7 @@ footer .brand-mark{width:34px;height:34px}
 footer .foot p{font-size:.85rem!important}
 footer .copy{margin:14px 0 0;padding-top:10px;font-size:.8rem}
 @media (min-width:900px){.foot{grid-template-columns:1.3fr 1fr 1.2fr .9fr}}
+.duo-team .duo-img img{max-height:460px;object-fit:cover;object-position:50% 50%}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
