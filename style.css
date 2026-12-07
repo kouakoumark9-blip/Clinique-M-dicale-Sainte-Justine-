@@ -545,3 +545,28 @@ h1,h2,h3{letter-spacing:-.01em}
 .mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#EDF3F8}
 .mapbox.live figure{visibility:hidden}
 @media (min-width:900px){.loc-grid{grid-template-columns:.85fr 1.15fr;align-items:stretch}.mapbox{min-height:420px}}
+
+/* Home: transparent header laid over the hero photo; turns solid on scroll */
+.home .topbar{position:absolute;left:0;right:0;top:0;z-index:70;background:rgba(6,28,48,.5);border-bottom:1px solid rgba(255,255,255,.18)}
+.home .header{position:fixed;left:0;right:0;top:37px;z-index:60;background:rgba(6,28,48,.42);border-bottom:1px solid rgba(255,255,255,.2);transition:background .2s,top .2s}
+.home .brand-text b,.home .brand-text span{color:#fff}
+.home .nav a{color:#fff}
+.home .nav a:hover{color:#fff;box-shadow:inset 0 -3px 0 rgba(255,255,255,.5)}
+.home .nav a[aria-current="page"]{color:#fff;box-shadow:inset 0 -3px 0 #fff;background:none}
+.home .head-cta .btn-blue{background:transparent;border:2px solid #fff;color:#fff}
+.home .head-cta .btn-blue:hover{background:#fff;color:var(--blue)}
+.home .menu-btn{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.home .header.solid{top:0;background:#fff;border-bottom:1px solid var(--line)}
+.home .header.solid .brand-text b{color:var(--blue)}
+.home .header.solid .brand-text span{color:var(--muted)}
+.home .header.solid .nav a{color:var(--ink)}
+.home .header.solid .nav a:hover{color:var(--blue);box-shadow:inset 0 -3px 0 var(--line)}
+.home .header.solid .nav a[aria-current="page"]{color:var(--blue);box-shadow:inset 0 -3px 0 var(--blue)}
+.home .header.solid .head-cta .btn-blue{background:var(--blue);border-color:var(--blue);color:#fff}
+.home .header.solid .menu-btn{background:#fff;border-color:var(--line);color:var(--blue)}
+/* Hero now starts at the very top of the page */
+.home .hero2{background-size:auto 450px;padding-top:470px}
+@media (min-width:640px){.home .hero2{background-size:auto 540px;padding-top:565px}}
+@media (min-width:900px){
+  .home .hero2{background-size:auto 150%;min-height:max(693px,calc(44.5vw + 113px));padding:173px 0 150px}
+}

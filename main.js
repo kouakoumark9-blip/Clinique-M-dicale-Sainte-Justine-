@@ -9,6 +9,13 @@
     if(h===file||(file===''&&h==='index.html')){a.setAttribute('aria-current','page')}
   });
 
+  // Home: header turns solid after the first scroll
+  var hd=$('.header');
+  if(hd && document.body.classList.contains('home')){
+    var sw=function(){hd.classList.toggle('solid',window.scrollY>40)};
+    sw(); window.addEventListener('scroll',sw,{passive:true});
+  }
+
   // Mobile menu
   var btn=$('#menuBtn'),drawer=$('#drawer'),icon=$('#menuIcon use');
   function setMenu(open){
