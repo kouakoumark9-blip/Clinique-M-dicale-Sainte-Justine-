@@ -469,3 +469,25 @@ h1,h2,h3{letter-spacing:-.01em}
   .hero-art img{height:430px;object-position:55% center}
   .hero2 h1{font-size:clamp(2.1rem,3.6vw,3.1rem)}
 }
+
+/* Hero: photo fills the whole band, text sits in a solid blue panel */
+.hero2{background:url(images/hero-bg.webp) 66% 12%/cover no-repeat;padding:230px 0 104px}
+.hero-art{display:none!important}
+.hero-grid{display:block!important}
+.hero-copy{background:var(--blue);border-radius:4px;padding:28px 22px}
+.hero2 h1{font-size:clamp(1.9rem,7vw,2.4rem);margin-top:14px}
+.hero2 .lead{font-size:1rem}
+@media (min-width:900px){
+  .hero2{background-size:auto 138%;background-position:left 28%;padding:84px 0 150px}
+  .hero-copy{max-width:540px;padding:40px 40px 36px}
+  .hero2 h1{font-size:2.4rem}
+  .badges2{gap:8px 18px}
+}
+
+.hero2{background:var(--blue) url(images/hero-bg.webp) 60% top/auto 330px no-repeat;padding:240px 0 112px}
+@media (min-width:640px){.hero2{background-size:auto 420px;padding-top:330px}}
+@media (min-width:900px){
+  .hero2{background-size:auto 128%;background-position:left 22%;padding:84px 0 150px}
+  .hero-copy{max-width:480px;padding:36px 34px 32px}
+  .hero2 h1{font-size:2.2rem}
+}
