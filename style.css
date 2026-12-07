@@ -607,6 +607,27 @@ h1,h2,h3{letter-spacing:-.01em}
   .dots{top:auto;bottom:128px}
 }
 @media (min-width:900px){.slide{background:linear-gradient(rgba(6,28,48,.4),rgba(6,28,48,.4)),var(--bg) 60% 25%/cover no-repeat var(--blue)}}
+/* Localisation: carte sur la moitié de la page */
+#localisation{padding:0}
+#localisation .wrap{max-width:none;padding:0}
+#localisation .loc-grid{gap:0}
+#localisation .loc-info{padding:48px 20px;display:flex;flex-direction:column;justify-content:center}
+#localisation .mapbox{border:0;border-radius:0;min-height:340px;display:flex}
+#localisation .mapbox figure{margin:0;display:flex;flex-direction:column;width:100%}
+#localisation .mapbox figure .mapimg{flex:1;display:block;min-height:300px}
+#localisation .mapbox figure img{width:100%;height:100%;object-fit:cover;display:block}
+@media (min-width:900px){
+  #localisation .loc-grid{grid-template-columns:1fr 1fr}
+  #localisation .loc-info{padding:72px max(24px,calc((100vw - 1180px)/2)) 72px max(24px,calc((100vw - 1180px)/2));padding-right:56px}
+  #localisation .mapbox{min-height:560px}
+}
+/* Icônes des pôles: bicolores pleines */
+.area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
+.area .aicon{width:64px;height:64px;display:block}
+.area{font-size:1rem;color:#1F2D3D}
+.area:hover{background:transparent;border-color:transparent}
+.area:hover .aicon{transform:scale(1.06)}
+.aicon{transition:transform .15s}
 /* Hero titre: grand, sobre, lisible */
 .hero2 h1.slide-title{font-weight:800;letter-spacing:-.025em;line-height:1.04;font-size:clamp(3.1rem,13vw,3.9rem);max-width:12em;text-shadow:none;position:relative;padding-top:22px}
 .slide-title::before{content:"";position:absolute;top:0;left:0;width:64px;height:4px;background:#2A9D8F}
