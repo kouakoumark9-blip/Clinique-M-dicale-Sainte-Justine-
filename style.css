@@ -856,7 +856,7 @@ html.js .rv,.rv{opacity:1!important;transform:none!important}
 .sv-content ul.plain{list-style:disc;margin:0 0 20px;padding-left:22px;line-height:1.7;color:#334155}
 .sv-content ul.plain li{margin-bottom:6px}
 .sv-content ol.sv-steps{margin-bottom:16px}
-.sv-fig{margin:0 0 22px}.sv-fig img[src*="psychologie-bloc"]{object-position:50% 45%}.sv-fig img[src*="dentaire-bloc"]{object-position:55% 40%}.sv-fig img[src*="dermatologie-bloc"]{object-position:50% 35%}.sv-fig img[src*="ophtalmologie-bloc"]{object-position:50% 20%}.sv-fig img{display:block;width:100%;max-height:420px;object-fit:cover;object-position:50% 55%;border-radius:8px}
+.sv-fig{margin:0 0 22px}.sv-fig img[src*="imagerie-bloc"]{object-position:50% 50%}.sv-fig img[src*="psychologie-bloc"]{object-position:50% 45%}.sv-fig img[src*="dentaire-bloc"]{object-position:55% 40%}.sv-fig img[src*="dermatologie-bloc"]{object-position:50% 35%}.sv-fig img[src*="ophtalmologie-bloc"]{object-position:50% 20%}.sv-fig img{display:block;width:100%;max-height:420px;object-fit:cover;object-position:50% 55%;border-radius:8px}
 .me-intro{padding:48px 0 24px}.me-grid{display:grid;gap:28px}
 .me-photo img{display:block;width:100%;height:auto;border-radius:8px}
 .me-text h2,.me-info h2,.me-urg h2{margin:0 0 12px}
