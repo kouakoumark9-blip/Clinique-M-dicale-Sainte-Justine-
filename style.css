@@ -810,6 +810,13 @@ footer .foot p{font-size:.85rem!important}
 footer .copy{margin:14px 0 0;padding-top:10px;font-size:.8rem}
 @media (min-width:900px){.foot{grid-template-columns:1.3fr 1fr 1.2fr .9fr}}
 .duo-team .duo-img img{max-height:460px;object-fit:cover;object-position:50% 50%}
+/* Vraies icônes (images) */
+.sp-card:hover::before{background:#DCEBFA}
+.sp-card:hover .sp-ic .aicon{filter:none;transform:scale(1.08)}
+.sp-ic .aicon{width:62px;height:62px}
+.area .aicon{width:72px;height:72px}
+.nav .dd-menu .aicon{width:32px;height:32px}
+.aicon.big{width:84px;height:84px}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
