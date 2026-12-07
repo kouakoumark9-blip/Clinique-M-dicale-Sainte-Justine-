@@ -354,3 +354,17 @@ nav a[aria-current="page"],.drawer a[aria-current="page"]{color:var(--blue);back
 .area .ai .icon{width:34px;height:34px;stroke-width:1.4}
 @media (min-width:640px){.areas{grid-template-columns:repeat(3,1fr)}}
 @media (min-width:1020px){.areas{grid-template-columns:repeat(5,1fr)}}
+
+.hero2::after{display:none}
+.hero-art{display:none}
+.hero2 h1{font-size:clamp(2.1rem,6.4vw,3.4rem);font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.hero2 .lead{font-weight:400}
+@media (min-width:900px){
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  .hero-art{display:block}
+  .hero-art svg{width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.25))}
+}
+.sec-head h2,.page-head h1{font-weight:700}
+.svc h3,.area,.care4 h3,.cc h3{font-weight:700}
+section{padding:72px 0}
+@media (min-width:900px){section{padding:104px 0}}
