@@ -781,6 +781,18 @@ html.js .areas .area.in .aicon,html.js .care4 .rv.in .ci,html.js .steps-list .rv
 .sp-txt{font-size:.93rem;line-height:1.9;color:#1d2b3a;margin:0;padding-right:0}
 .sp-btn{align-self:flex-start;border-radius:0 0 4px 4px;background:#EDEDED;color:#666;padding:14px 20px;font-weight:400;font-size:.95rem;box-shadow:0 6px 14px rgba(0,35,71,.06)}
 .sp-btn:hover{background:#2461A5;color:#fff}
+/* Témoignages (qualités) */
+.temo{background:#EEF7FD;padding:64px 0 80px}
+.temo-head{text-align:center;max-width:46em;margin:0 auto 40px}
+.temo-head h2{font-size:clamp(1.8rem,4.6vw,2.5rem);font-weight:800;letter-spacing:-.02em;color:#002347;margin:0 0 12px}
+.temo-head p{margin:0;color:#434343}
+.temo-grid{display:grid;gap:24px}
+.temo-card{background:#fff;text-align:center;padding:38px 30px 40px;box-shadow:0 6px 22px rgba(0,35,71,.06);transition:box-shadow .25s ease}
+.temo-card:hover{box-shadow:0 14px 34px rgba(0,35,71,.14)}
+.temo-card .quote{width:34px;height:28px;margin:0 auto 18px;display:block}
+.temo-card h3{margin:0 0 10px;font-size:1.15rem;font-weight:700;color:#0A3559}
+.temo-card p{margin:0;line-height:1.9;color:#1d2b3a}
+@media (min-width:900px){.temo-grid{grid-template-columns:repeat(3,1fr);gap:30px}.temo{padding:84px 0 100px}}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}

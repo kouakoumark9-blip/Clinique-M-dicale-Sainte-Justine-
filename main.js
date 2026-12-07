@@ -104,7 +104,7 @@
     function prog(){tick=false;var h=document.documentElement.scrollHeight-window.innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,window.scrollY/h):0)+')'}
     window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(prog)}},{passive:true});prog();
     if(reduce||!('IntersectionObserver' in window))return;
-    var sel='.sec-head,.care4>div,.areas .area,.steps-list li,.svc,.cc,.rev,.ab-list li,.ab-txt,.faq details,.duo-img,.duo-txt,.wbox,.wart,.sv-content,.sv-side,.partner,.cards3>*,.mapbox,.cta-band .wrap,.infostrip .wrap,.more,.checks li,.page-head .wrap';
+    var sel='.sec-head,.care4>div,.areas .area,.steps-list li,.svc,.cc,.rev,.ab-list li,.ab-txt,.faq details,.duo-img,.duo-txt,.wbox,.wart,.sv-content,.sv-side,.partner,.cards3>*,.mapbox,.temo-card,.temo-head,.cta-band .wrap,.infostrip .wrap,.more,.checks li,.page-head .wrap';
     var els=$$(sel).filter(function(e){return !e.closest('.hero2')&&!e.closest('.header')});
     var groups=new Map();
     els.forEach(function(e){
