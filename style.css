@@ -874,3 +874,12 @@ ul.plain{list-style:disc;padding-left:22px;line-height:1.7;color:#334155;margin:
 .me-call .btn{display:flex;justify-content:center;margin:0 0 10px}.me-call p{font-size:.9rem}
 .more-link{display:block;margin-top:6px;color:#0F4C81;font-weight:600}
 @media(min-width:900px){.me-grid{grid-template-columns:5fr 7fr;gap:56px;align-items:start}.me-cols{grid-template-columns:repeat(3,1fr)}.me-urg-grid{grid-template-columns:1.6fr 1fr;gap:56px}.me-intro{padding:64px 0 32px}}
+
+/* Assurances partenaires */
+.assur-logos{padding:36px 0 44px;background:#fff;border-top:1px solid #E2E8F0}
+.assur-logos h2{font-size:1.15rem;text-align:center;margin:0 0 20px;color:#0B2545}
+.logo-row{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.logo-row li{width:calc(50% - 6px);height:88px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #E2E8F0;border-radius:8px;padding:14px 18px}
+.logo-row img{display:block;max-width:100%;max-height:54px;width:auto;height:auto;object-fit:contain}
+@media(min-width:640px){.logo-row li{width:calc(25% - 9px)}}
+@media(min-width:900px){.logo-row li{height:104px;padding:16px 28px}.logo-row img{max-height:66px}}
