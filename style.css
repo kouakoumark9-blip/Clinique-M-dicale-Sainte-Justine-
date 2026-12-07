@@ -886,3 +886,27 @@ ul.plain{list-style:disc;padding-left:22px;line-height:1.7;color:#334155;margin:
 @keyframes logoRight{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(max-width:640px){.logo-track li{width:160px;height:80px}.logo-track img{max-height:48px}}
 @media(prefers-reduced-motion:reduce){.logo-track{animation:none!important;width:auto;flex-wrap:wrap;justify-content:center;padding:0 16px}.logo-track li[aria-hidden]{display:none}.logo-marquee{-webkit-mask-image:none;mask-image:none}}
+
+/* Finitions mobile */
+@media (max-width:640px){
+  html{-webkit-text-size-adjust:100%}
+    .fab{left:0!important;right:0!important;bottom:0!important;flex-direction:row!important;gap:0!important;padding-bottom:env(safe-area-inset-bottom,0px);background:#fff;border-top:1px solid #E2E8F0;box-shadow:0 -4px 16px rgba(10,53,89,.08)}
+  .fab a{flex:1;display:flex!important;align-items:center;justify-content:center;width:auto!important;height:54px!important;border-radius:0!important;box-shadow:none!important;gap:8px;font-weight:700;font-size:.95rem}
+  .fab a.wa::after{content:"WhatsApp"}
+  .fab a.call::after{content:"Urgence 24h/24"}
+  .fab a .icon{width:22px!important;height:22px!important}
+  body{padding-bottom:62px!important}
+  .slide-title{font-size:clamp(1.9rem,8.4vw,2.4rem)!important;line-height:1.12!important}
+  .hero h1{font-size:clamp(1.9rem,8.4vw,2.4rem)!important;line-height:1.12!important}
+  .dots{gap:4px}
+  .dot-btn{min-width:32px;min-height:32px}
+  footer a{display:inline-block;padding:7px 0}
+  footer li{margin:0}
+  .btn{min-height:46px}
+  .sec-head h2,h2{overflow-wrap:break-word;hyphens:auto}
+  img{max-width:100%;height:auto}
+}
+@media (max-width:380px){
+  .wrap{padding-left:16px;padding-right:16px}
+  .head-cta .btn,.urg-pill{font-size:.85rem}
+}
