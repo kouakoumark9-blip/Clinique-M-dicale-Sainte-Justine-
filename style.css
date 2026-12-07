@@ -732,6 +732,33 @@ html.js .areas .area.in .aicon,html.js .care4 .rv.in .ci,html.js .steps-list .rv
 .faq summary:hover{background:var(--bg-alt)}
 .svc-link,.nav a{transition:color .2s}
 @media (prefers-reduced-motion:reduce){.slide,.hero2 h1.slide-title,.slide-title::before,body{animation:none}}
+/* Page spécialités (grille de cartes) */
+.sp-head{padding:56px 0 8px;text-align:center}
+.sp-head h1{font-size:clamp(2rem,5vw,2.8rem);font-weight:800;letter-spacing:-.02em;margin:0 0 14px;color:#0A3559}
+.sp-head p{max-width:46em;margin:0 auto;color:var(--muted);font-size:1.05rem}
+.sp-grid-sec{padding:36px 0 72px}
+.sp-grid{display:grid;gap:26px;grid-template-columns:1fr}
+@media (min-width:640px){.sp-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.sp-grid{grid-template-columns:repeat(3,1fr);gap:30px}}
+.sp-col{display:flex;flex-direction:column;gap:14px}
+.sp-card{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;padding:34px 26px;background:#fff;border:1px solid var(--line);border-radius:8px;transition:box-shadow .25s,border-color .25s}
+.sp-card:hover{box-shadow:0 14px 34px rgba(15,76,129,.14);border-color:#bcd2e6}
+.sp-ic{width:84px;height:84px;display:grid;place-items:center;border-radius:50%;background:var(--bg-alt)}
+.sp-ic .aicon{width:50px;height:50px}
+.sp-title{margin:0;font-size:1.25rem;font-weight:800;color:#0A3559}
+.sp-sub{margin:0;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mint-ink,#1b7d70)}
+.sp-txt{margin:0;color:var(--muted)}
+.sp-btn{align-self:center;display:inline-flex;padding:11px 26px;border-radius:999px;background:#EEF2F6;color:#0A3559;font-weight:700;text-decoration:none;font-size:.92rem;transition:background .2s,color .2s}
+.sp-btn:hover{background:var(--blue);color:#fff}
+/* Détail : barre latérale des spécialités */
+.sv-aside{display:grid;gap:20px;align-content:start}
+.sv-list{border:1px solid var(--line);border-radius:8px;background:#fff;padding:22px 0 10px;overflow:hidden}
+.sv-list h3{margin:0 22px 12px;font-size:1.1rem;font-weight:800;color:#0A3559}
+.sv-list ul{list-style:none;margin:0;padding:0}
+.sv-list a{display:block;padding:11px 22px;text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem;border-left:3px solid transparent;transition:background .2s,color .2s,border-color .2s}
+.sv-list a:hover{background:var(--bg-alt);color:var(--blue);border-left-color:var(--blue)}
+.sv-list a[aria-current="page"]{background:var(--bg-alt);color:var(--blue);border-left-color:var(--blue)}
+@media (min-width:1000px){.sp-grid{display:flex;flex-wrap:wrap;justify-content:center}.sp-col{width:calc((100% - 60px)/3)}}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
