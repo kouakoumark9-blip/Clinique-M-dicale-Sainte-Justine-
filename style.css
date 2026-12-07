@@ -491,3 +491,16 @@ h1,h2,h3{letter-spacing:-.01em}
   .hero-copy{max-width:480px;padding:36px 34px 32px}
   .hero2 h1{font-size:2.2rem}
 }
+
+/* Hero: no panel, text directly on the photo */
+.hero-copy{background:none;padding:0;border-radius:0}
+@media (min-width:900px){
+  .hero2{background:linear-gradient(rgba(6,28,48,.45),rgba(6,28,48,.45)),url(images/hero-bg.webp) left 22%/auto 128% no-repeat var(--blue);padding:110px 0 170px}
+  .hero-copy{max-width:520px}
+  .hero-copy h1,.hero-copy .lead,.hero-copy .kicker2,.hero-copy .badges2{text-shadow:0 1px 16px rgba(0,0,0,.5)}
+  .hero2 h1{font-size:2.5rem}
+}
+
+.hero2{padding-top:348px}
+@media (min-width:640px){.hero2{padding-top:440px}}
+@media (min-width:900px){.hero2{padding-top:110px}}
