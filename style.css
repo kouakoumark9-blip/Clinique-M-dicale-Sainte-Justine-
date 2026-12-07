@@ -793,6 +793,10 @@ html.js .areas .area.in .aicon,html.js .care4 .rv.in .ci,html.js .steps-list .rv
 .temo-card h3{margin:0 0 10px;font-size:1.15rem;font-weight:700;color:#0A3559}
 .temo-card p{margin:0;line-height:1.9;color:#1d2b3a}
 @media (min-width:900px){.temo-grid{grid-template-columns:repeat(3,1fr);gap:30px}.temo{padding:84px 0 100px}}
+/* Bloc chirurgie (inversé) */
+@media (min-width:900px){.duo-rev .wrap{grid-template-columns:1.1fr .9fr}.duo-rev .duo-img{order:2}.duo-rev .duo-txt{order:1}}
+.duo-rev .duo-img img{max-height:460px;object-position:50% 50%}
+.duo-rev.alt{background:var(--bg-alt)}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
