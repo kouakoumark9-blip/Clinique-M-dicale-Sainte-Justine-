@@ -504,3 +504,11 @@ h1,h2,h3{letter-spacing:-.01em}
 .hero2{padding-top:348px}
 @media (min-width:640px){.hero2{padding-top:440px}}
 @media (min-width:900px){.hero2{padding-top:110px}}
+
+.hero2 h1{font-size:clamp(2.2rem,8vw,2.8rem);line-height:1.08;max-width:12em}
+.hero2 .subhead{font-size:1.2rem;font-weight:600;margin-top:16px;color:#fff;max-width:26em}
+.hero2 .subhead + .lead{margin-top:12px}
+@media (min-width:900px){
+  .hero2 h1{font-size:3.1rem}
+  .hero-copy .subhead{text-shadow:0 1px 16px rgba(0,0,0,.5)}
+}
