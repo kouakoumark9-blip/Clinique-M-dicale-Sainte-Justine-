@@ -704,6 +704,34 @@ html.js .rv.in{opacity:1;transform:none}
 .svc,.rev,.cc,.steps-list li,.ab-list li,.area{transition:box-shadow .25s ease,border-color .25s ease,background .2s,opacity .7s cubic-bezier(.2,.65,.2,1),transform .7s cubic-bezier(.2,.65,.2,1)}
 .svc:hover,.rev:hover,.steps-list li:hover,.ab-list li:hover{box-shadow:0 10px 28px rgba(15,76,129,.12)}
 @media (prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none;transition:none}}
+/* Effets avancés */
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes riseIn{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes growX{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes fadePage{from{opacity:0}to{opacity:1}}
+body{animation:fadePage .5s ease both}
+.slide{animation:kb 2.4s cubic-bezier(.2,.6,.2,1) both}
+.hero2 h1.slide-title{animation:riseIn 1s cubic-bezier(.2,.65,.2,1) .25s both}
+.slide-title::before{transform-origin:0 50%;animation:growX .9s cubic-bezier(.2,.65,.2,1) .1s both}
+html.js .rv.from-l{transform:translateX(-44px)}
+html.js .rv.from-r{transform:translateX(44px)}
+html.js .rv.from-l.in,html.js .rv.from-r.in{transform:none}
+html.js .duo-img.rv img,html.js .wart.rv img{transform:scale(1.07);transition:transform 1.3s cubic-bezier(.2,.65,.2,1)}
+html.js .duo-img.rv.in img,html.js .wart.rv.in img{transform:scale(1)}
+html.js .duo-img.rv,html.js .wart.rv{overflow:hidden;border-radius:8px}
+html.js .rv-line h2::after{transform:scaleX(0);transform-origin:0 50%;transition:transform .8s cubic-bezier(.2,.65,.2,1) .25s}
+html.js .rv-line.in h2::after{transform:scaleX(1)}
+html.js .areas .area .aicon,html.js .care4 .ci,html.js .steps-list .n{transform:scale(.6);opacity:0;transition:transform .6s cubic-bezier(.3,1.4,.5,1) .15s,opacity .5s ease .15s}
+html.js .areas .area.in .aicon,html.js .care4 .rv.in .ci,html.js .steps-list .rv.in .n{transform:none;opacity:1}
+.area:hover .aicon{transform:scale(1.1) translateY(-2px)}
+.btn{transition:transform .15s ease,box-shadow .2s ease,background .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,76,129,.22)}
+.btn:active{transform:translateY(0);box-shadow:none}
+.faq details[open] p{animation:riseIn .35s ease both}
+.faq summary{transition:background .2s}
+.faq summary:hover{background:var(--bg-alt)}
+.svc-link,.nav a{transition:color .2s}
+@media (prefers-reduced-motion:reduce){.slide,.hero2 h1.slide-title,.slide-title::before,body{animation:none}}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}

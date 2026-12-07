@@ -117,4 +117,42 @@
     },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
     els.forEach(function(e){io.observe(e)});
   })();
+
+
+  // Effets avancés : sens d'apparition, parallaxe du hero, compteur de la note
+  (function(){
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce)return;
+    var L='.duo-img,.wbox,.sv-content,.ab-txt',R='.duo-txt,.wart,.sv-side,.ab-list';
+    $$(L).forEach(function(e){e.classList.add('from-l')});
+    $$(R).forEach(function(e){e.classList.add('from-r')});
+    $$('.sec-head.line').forEach(function(e){e.classList.add('rv-line')});
+    // Parallaxe douce du hero (ordinateur)
+    var slide=$('.hero2 .slide'),ticking=false;
+    function par(){
+      ticking=false;
+      if(!slide||window.innerWidth<900)return;
+      var y=Math.min(window.scrollY,900);
+      slide.style.backgroundPosition='60% calc(25% + '+Math.round(y*0.22)+'px)';
+      var t=$('.slide-title');if(t){t.style.transform='translateY('+Math.round(y*0.12)+'px)';t.style.opacity=String(Math.max(0,1-y/650))}
+    }
+    window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});
+    // Compteur de la note 4,5
+    var sc=$('.rating .score');
+    if(sc&&'IntersectionObserver' in window){
+      var small=sc.querySelector('small'),sm=small?small.outerHTML:'';
+      var io2=new IntersectionObserver(function(en){
+        en.forEach(function(x){
+          if(!x.isIntersecting)return;io2.disconnect();
+          var t0=null,dur=1200;
+          function step(t){
+            if(!t0)t0=t;var p=Math.min(1,(t-t0)/dur),v=(4.5*(1-Math.pow(1-p,3))).toFixed(1).replace('.',',');
+            sc.innerHTML=v+sm;if(p<1)requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        });
+      },{threshold:.6});
+      io2.observe(sc);
+    }
+  })();
 })();
