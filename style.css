@@ -798,6 +798,17 @@ html.js .areas .area.in .aicon,html.js .care4 .rv.in .ci,html.js .steps-list .rv
 .duo-rev .duo-img img{max-height:460px;object-position:50% 50%}
 .duo-rev.alt{background:var(--bg-alt)}
 .duo-card .duo-img img{max-height:480px;object-position:50% 50%}
+/* Pied de page compact */
+footer{padding:26px 0 12px}
+.foot{gap:16px}
+footer h4{margin:0 0 8px;font-size:.9rem}
+footer ul{gap:3px;font-size:.85rem;line-height:1.4}
+footer p{line-height:1.45}
+footer .brand{margin-bottom:8px!important}
+footer .brand-mark{width:34px;height:34px}
+footer .foot p{font-size:.85rem!important}
+footer .copy{margin:14px 0 0;padding-top:10px;font-size:.8rem}
+@media (min-width:900px){.foot{grid-template-columns:1.3fr 1fr 1.2fr .9fr}}
 /* Icônes des pôles: bicolores pleines */
 .area .ai{width:76px;height:76px;border:0;background:none;border-radius:0;box-shadow:none}
 .area .aicon{width:64px;height:64px;display:block}
