@@ -1096,3 +1096,4 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 @media (min-width:640px){.slots{grid-template-columns:repeat(6,1fr)}}
 .cal,.slot-wrap{max-width:440px}.cal-d{aspect-ratio:auto;height:40px;min-height:0}.cal-g>span{height:auto}
 .cal-sel{align-self:flex-start;width:fit-content}
+#result{display:none!important}

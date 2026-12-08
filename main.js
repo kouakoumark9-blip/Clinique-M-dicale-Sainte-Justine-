@@ -63,6 +63,7 @@
   var form=$('#rdvForm');
   if(form){
     var spec=$('#spec'),result=$('#result');
+    if(!window.__pdfLoading){window.__pdfLoading=1;var s1=document.createElement('script');s1.src='jspdf.min.js';s1.onload=function(){var s2=document.createElement('script');s2.src='rdv-pdf.js';document.head.appendChild(s2)};document.head.appendChild(s1)}
     $('#date').min=d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());
     try{
       var want=new URLSearchParams(location.search).get('spec');
@@ -104,8 +105,7 @@
         }
       });}
       if(!window.__pdfLoading){window.__pdfLoading=1;var s1=document.createElement('script');s1.src='jspdf.min.js';s1.onload=function(){var s2=document.createElement('script');s2.src='rdv-pdf.js';document.head.appendChild(s2)};document.head.appendChild(s1)}
-      result.classList.add('show');
-      result.scrollIntoView({behavior:'smooth',block:'nearest'});
+      wa.click();
     });
     ['nom','tel','spec'].forEach(function(id){
       var el=$('#'+id); el.addEventListener('input',function(){el.closest('.field').classList.remove('bad')});
