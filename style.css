@@ -1034,3 +1034,15 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 @media (min-width:900px){.hero2 p.slide-title{font-size:clamp(4rem,6.2vw,6rem);max-width:9.6em;padding-top:28px}}
 @media (min-width:640px) and (max-width:899px){.hero2 p.slide-title{font-size:clamp(3rem,7.6vw,4rem)}}
 @media (max-width:639px){.hero2 p.slide-title{font-weight:800!important;padding-top:0!important}}
+
+/* Autres spécialités */
+.sp-more-grid{display:grid;gap:18px;margin-top:8px}
+.sp-more-card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px 22px;box-shadow:0 1px 2px rgba(10,53,89,.04)}
+.sp-more-card h3{font-size:1.1rem;color:var(--blue);margin:0 0 14px;padding-bottom:12px;border-bottom:2px solid #E4ECF4}
+.sp-more-card ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sp-more-card li{position:relative;padding-left:26px;font-weight:600;color:var(--ink);line-height:1.4}
+.sp-more-card li::before{content:"";position:absolute;left:0;top:.35em;width:14px;height:8px;border-left:2.5px solid #2A9D8F;border-bottom:2.5px solid #2A9D8F;transform:rotate(-45deg)}
+.sp-more-note{margin-top:18px;color:var(--muted);font-size:.95rem}
+.sp-more .more{margin-top:22px}
+@media (min-width:760px){.sp-more-grid{grid-template-columns:repeat(3,1fr);gap:22px}}
+#contenu .wrap > p.sp-more-note{margin:20px 0 0}
