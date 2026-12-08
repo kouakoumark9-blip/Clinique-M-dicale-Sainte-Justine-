@@ -1046,3 +1046,6 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .sp-more .more{margin-top:22px}
 @media (min-width:760px){.sp-more-grid{grid-template-columns:repeat(3,1fr);gap:22px}}
 #contenu .wrap > p.sp-more-note{margin:20px 0 0}
+
+.logo-track li{width:260px;height:124px;padding:12px 22px}.logo-track img{max-height:88px}
+@media (max-width:639px){.logo-track li{width:200px;height:104px;padding:10px 16px}.logo-track img{max-height:72px}}
