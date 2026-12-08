@@ -1099,3 +1099,4 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 #result{display:none!important}
 .slot-tab{font-size:.78rem;padding:0 2px}
 .fab .wa{background:#0F4C81}.fab a.wa::after{content:"Rendez-vous"}
+.slot-tabs{display:none!important}.slot-g[hidden]{display:block!important}.slot-t{display:block!important}.slot-wrap{max-height:none}.slot-g+.slot-g{margin-top:16px}
