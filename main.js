@@ -96,3 +96,22 @@
 
 
 })();
+/* fx-home : effets discrets de la page d'accueil */
+(function(){
+  var d=document,b=d.body;
+  var hd=d.querySelector('.header');
+  if(hd){var onS=function(){hd.classList.toggle('is-scrolled',window.scrollY>8)};onS();window.addEventListener('scroll',onS,{passive:true})}
+  if(!b.classList.contains('home'))return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  d.documentElement.classList.add('js');
+  var sel=['.infostrip .card','#engagements .sec-head','#engagements article','.welcome .wrap > *','.duo-img','.duo .duo-txt','.duo .wrap > div','#poles .sec-head','#poles article','.steps .sec-head','.steps-list li','.temo .sec-head','.temo .rev','#localisation .wrap > *','.assur-logos .wrap'];
+  var els=[];
+  sel.forEach(function(s){d.querySelectorAll('main '+s).forEach(function(e){if(els.indexOf(e)<0&&!e.closest('.hero2'))els.push(e)})});
+  els.forEach(function(e){
+    var sib=e.parentElement?Array.prototype.indexOf.call(e.parentElement.children,e):0;
+    e.style.setProperty('--d',(Math.min(sib,4)*90)+'ms');
+    e.classList.add('rv');
+  });
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
