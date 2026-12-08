@@ -991,3 +991,5 @@ html.js .care4 .ci,html.js .steps-list .n{transform:none;opacity:1}
 
 h1,h2,h3,h4,.sec-head h2{-webkit-hyphens:none!important;hyphens:none!important;overflow-wrap:normal!important;word-break:normal!important;text-wrap:balance}
 @media (max-width:639px){h2{font-size:clamp(1.55rem,7vw,1.9rem)}}
+
+@media (max-width:639px){#engagements{display:none!important}}
