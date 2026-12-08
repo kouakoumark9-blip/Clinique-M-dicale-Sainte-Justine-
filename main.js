@@ -71,7 +71,7 @@
     var fr=function(iso){var x=iso.split('-');return x[2]+'/'+x[1]+'/'+x[0]};
     form.addEventListener('submit',function(e){
       e.preventDefault();
-      var nom=$('#nom').value.trim(),tel=$('#tel').value.trim(),sp=spec.value,as=$('#assur').value,dt=$('#date').value;
+      var nom=$('#nom').value.trim(),tel=$('#tel').value.trim(),sp=spec.value,dt=$('#date').value;
       var okNom=nom.length>1,okTel=tel.replace(/\D/g,'').length>=8,okSp=!!sp;
       $('#f-nom').classList.toggle('bad',!okNom);
       $('#f-tel').classList.toggle('bad',!okTel);
@@ -81,7 +81,7 @@
         result.classList.remove('show');
         return;
       }
-      var lines=['Bonjour CMSJ, je souhaite un rendez-vous.','Nom : '+nom,'Téléphone : '+tel,'Spécialité : '+sp,'Assurance : '+(as||'Aucune / non précisée')];
+      var lines=['Bonjour CMSJ, je souhaite un rendez-vous.','Nom : '+nom,'Téléphone : '+tel,'Spécialité : '+sp];
       if(dt) lines.push('Date souhaitée : '+fr(dt));
       var hr=$('#heure'); if(hr&&hr.value) lines.push('Heure souhaitée : '+hr.value);
       var msg=lines.join('\n');
