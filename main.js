@@ -86,15 +86,6 @@
       var hr=$('#heure'); if(hr&&hr.value) lines.push('Heure souhaitée : '+hr.value);
       var msg=lines.join('\n');
       $('#summary').textContent=msg;
-      var nw=new Date(),pp=function(n){return n<10?'0'+n:''+n};
-      var refEl=$('#rdRef'); if(refEl&&!refEl.dataset.k){refEl.dataset.k='1';refEl.textContent='CMSJ-'+nw.getFullYear().toString().slice(2)+pp(nw.getMonth()+1)+pp(nw.getDate())+'-'+Math.floor(1000+Math.random()*9000);}
-      $('#rdNow').textContent=pp(nw.getDate())+'/'+pp(nw.getMonth()+1)+'/'+nw.getFullYear()+' à '+pp(nw.getHours())+'h'+pp(nw.getMinutes());
-      $('#rdNom').textContent=nom;$('#rdTel').textContent=tel;$('#rdSpec').textContent=sp;
-      $('#rdDate').textContent=dt?fr(dt):'À convenir';
-      var hh=$('#heure'); $('#rdHeure').textContent=(hh&&hh.value)?hh.value:'À convenir';
-      var pr=$('#rdPrint'); if(pr&&!pr.dataset.k){pr.dataset.k='1';pr.addEventListener('click',function(){window.print()});}
-      if(refEl) msg='Réf. '+refEl.textContent+'\n'+msg;
-      $('#summary').textContent=msg;
       $('#waSend').setAttribute('href','https://wa.me/2250546433386?text='+encodeURIComponent(msg));
       result.classList.add('show');
       result.scrollIntoView({behavior:'smooth',block:'nearest'});
