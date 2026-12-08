@@ -1025,6 +1025,7 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 }
 @media (max-width:639px){
   .hero2 .slide,.hero2 .slide[data-i="0"],.hero2 .slide[data-i="1"]{
-    background:radial-gradient(ellipse 80% 55% at 70% 15%,rgba(255,255,255,.22),rgba(255,255,255,0) 70%),linear-gradient(rgba(6,28,48,.1) 0%,rgba(6,28,48,.3) 50%,rgba(6,28,48,.52) 100%),var(--bg) center 22%/cover no-repeat!important}
+    background:radial-gradient(ellipse 80% 55% at 70% 15%,rgba(255,255,255,.22),rgba(255,255,255,0) 70%),linear-gradient(rgba(6,28,48,.08) 0%,rgba(6,28,48,.2) 25%,rgba(6,28,48,.42) 50%,rgba(6,28,48,.5) 75%,rgba(6,28,48,.55) 100%),var(--bg) center 22%/cover no-repeat!important}
   .hero2 .slide-title{text-shadow:0 2px 14px rgba(0,0,0,.6),0 0 2px rgba(0,0,0,.4)}
+  .hero-btn-ghost{background:rgba(6,28,48,.38)!important;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
 }
