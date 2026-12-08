@@ -134,3 +134,11 @@
     e.classList.add('rv');io.observe(e);
   })});
 })();
+/* back-btn : retour à la page précédente du site, sinon lien de repli */
+(function(){
+  var b=document.querySelector('[data-back]');if(!b)return;
+  b.addEventListener('click',function(e){
+    var ref=document.referrer;
+    if(ref&&ref.indexOf(location.origin)===0&&history.length>1){e.preventDefault();history.back()}
+  });
+})();
