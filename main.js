@@ -115,3 +115,22 @@
   var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
   els.forEach(function(e){io.observe(e)});
 })();
+/* fx-all : apparition progressive de tous les blocs de la page d'accueil + barre de progression */
+(function(){
+  var d=document,b=d.body;
+  if(!b.classList.contains('home'))return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  var bar=d.createElement('div');bar.className='scroll-bar';bar.setAttribute('aria-hidden','true');b.appendChild(bar);
+  var tk=false;function up(){var h=d.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';tk=false}
+  window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(up)}},{passive:true});up();
+  var sel=['.areas .area','.more','.infostrip .wrap > *','.sec-head p','.steps .btn','.temo .more','footer .wrap > div','footer .wrap > *','.assur-logos .logo-marquee','.duo .btn','.duo p','.duo h2','.duo .eyebrow','#engagements .wrap > *','.cta-band .wrap','.cta .wrap'];
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.01,rootMargin:'0px 0px -3% 0px'});
+  var seen=[];
+  sel.forEach(function(s){d.querySelectorAll(s).forEach(function(e){
+    if(seen.indexOf(e)>=0||e.classList.contains('rv')||e.closest('.rv')||e.closest('.hero2')||e.closest('.header')||e.closest('.fab'))return;
+    seen.push(e);
+    var i=e.parentElement?Array.prototype.indexOf.call(e.parentElement.children,e):0;
+    e.style.setProperty('--d',(Math.min(i,11)*60)+'ms');
+    e.classList.add('rv');io.observe(e);
+  })});
+})();
