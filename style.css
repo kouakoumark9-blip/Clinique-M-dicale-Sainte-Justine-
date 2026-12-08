@@ -993,3 +993,5 @@ h1,h2,h3,h4,.sec-head h2{-webkit-hyphens:none!important;hyphens:none!important;o
 @media (max-width:639px){h2{font-size:clamp(1.55rem,7vw,1.9rem)}}
 
 @media (max-width:639px){#engagements{display:none!important}}
+
+@media (max-width:900px),(hover:none) and (pointer:coarse){#engagements{display:none!important}}
