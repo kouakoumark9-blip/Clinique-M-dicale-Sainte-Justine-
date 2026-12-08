@@ -946,3 +946,16 @@ html.js footer .rv{transform:translateY(14px)}
 html.js footer .rv.in{transform:none}
 
 html.js .care4 .ci,html.js .steps-list .n{transform:none;opacity:1}
+
+/* Mobile : le texte du hero s'affiche sur la photo, sans bloc bleu */
+@media (max-width:639px){
+  .hero2{background:#0A3559!important;padding:0!important}
+  .hero2 .slides,.hero2 .slider-inner{display:grid}
+  .hero2 .slide,.hero2 .slide[data-i="0"],.hero2 .slide[data-i="1"]{
+    background:linear-gradient(to top,rgba(6,28,48,.88) 0%,rgba(6,28,48,.62) 38%,rgba(6,28,48,.12) 72%,rgba(6,28,48,.28) 100%),var(--bg) center 30%/cover no-repeat!important;
+    min-height:min(84vh,680px)!important;padding:0 0 136px!important;display:flex!important;align-items:flex-end}
+  .hero2 .slide .wrap{width:100%}
+  .hero2 .slide-title{text-shadow:0 2px 14px rgba(0,0,0,.45);max-width:11em}
+  .hero2 .hero-copy{background:none!important;padding:0!important}
+  .hero2 .dots{position:absolute;left:0;right:0;top:auto!important;height:auto!important;bottom:88px;z-index:3;justify-content:flex-start;padding-left:20px}
+}
