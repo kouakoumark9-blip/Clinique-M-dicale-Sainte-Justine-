@@ -1066,3 +1066,10 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .cal-d:disabled{background:transparent;color:#B6C0CC;cursor:not-allowed}
 .cal-sel{margin:8px 0 0;font-size:.9rem;color:#475569}
 .cal-d.sel,.cal-d.sel:hover:not(:disabled){background:#0F4C81;color:#fff}
+.slot-wrap{border:1px solid #D5DEE8;border-radius:12px;background:#fff;padding:12px;max-width:340px}
+.slot-g+.slot-g{margin-top:12px}
+.slot-t{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#64748B;margin-bottom:6px}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.slot{border:1px solid #D5DEE8;background:#F8FAFC;border-radius:8px;min-height:38px;font:inherit;font-size:.85rem;font-weight:600;color:#0B2545;cursor:pointer;padding:0}
+.slot:hover{background:#DCEBF7}
+.slot.sel,.slot.sel:hover{background:#0F4C81;border-color:#0F4C81;color:#fff}
