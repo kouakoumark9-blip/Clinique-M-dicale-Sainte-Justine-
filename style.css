@@ -933,3 +933,7 @@ html.js .duo-img.rv.in img{transform:scale(1)}
 .home .steps-list li:hover,.home .temo .rev:hover{transform:translateY(-4px);box-shadow:0 14px 30px -14px rgba(15,76,129,.35);border-color:#BBD0E4}
 @media (hover:none){.home .btn:hover,.home .steps-list li:hover,.home .temo .rev:hover{transform:none}}
 @media (prefers-reduced-motion:reduce){.slide .slide-title{opacity:1;transform:none;transition:none}.home *{transition:none!important}}
+
+/* Icônes des pôles : toujours visibles */
+html.js .areas .area .aicon{transform:none;opacity:1}
+html.js .areas .area:hover .aicon{transform:scale(1.06)}
