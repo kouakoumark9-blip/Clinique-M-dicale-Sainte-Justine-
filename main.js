@@ -85,8 +85,25 @@
       if(dt) lines.push('Date souhaitée : '+fr(dt));
       var hr=$('#heure'); if(hr&&hr.value) lines.push('Heure souhaitée : '+hr.value);
       var msg=lines.join('\n');
+      var D={nom:nom,tel:tel,spec:sp,date:dt?fr(dt):'À convenir',heure:(hr&&hr.value)?hr.value:'À convenir',ref:'',now:''};
+      window.__rdv=D; window.__rdvBase=msg;
       $('#summary').textContent=msg;
       $('#waSend').setAttribute('href','https://wa.me/2250546433386?text='+encodeURIComponent(msg));
+      var wa=$('#waSend');
+      if(!wa.dataset.k){wa.dataset.k='1';wa.addEventListener('click',function(ev){
+        var X=window.__rdv; if(!X||!window.cmsjRdvPdf||!window.jspdf) return;
+        ev.preventDefault();
+        X.ref=window.cmsjRdvRef();X.now=window.cmsjRdvNow();window.__rdvMsg='Réf. '+X.ref+'\n'+window.__rdvBase;wa.setAttribute('href','https://wa.me/2250546433386?text='+encodeURIComponent(window.__rdvMsg));
+        var blob=window.cmsjRdvPdf(X),name='Demande-RDV-CMSJ-'+X.ref+'.pdf',file=null;
+        try{file=new File([blob],name,{type:'application/pdf'})}catch(e){}
+        if(file&&navigator.canShare&&navigator.canShare({files:[file]})){
+          navigator.share({files:[file],title:'Demande de rendez-vous CMSJ',text:window.__rdvMsg}).catch(function(){});
+        }else{
+          var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();
+          setTimeout(function(){window.open(wa.getAttribute('href'),'_blank')},700);
+        }
+      });}
+      if(!window.__pdfLoading){window.__pdfLoading=1;var s1=document.createElement('script');s1.src='jspdf.min.js';s1.onload=function(){var s2=document.createElement('script');s2.src='rdv-pdf.js';document.head.appendChild(s2)};document.head.appendChild(s1)}
       result.classList.add('show');
       result.scrollIntoView({behavior:'smooth',block:'nearest'});
     });
