@@ -83,6 +83,7 @@
       }
       var lines=['Bonjour CMSJ, je souhaite un rendez-vous.','Nom : '+nom,'Téléphone : '+tel,'Spécialité : '+sp,'Assurance : '+(as||'Aucune / non précisée')];
       if(dt) lines.push('Date souhaitée : '+fr(dt));
+      var hr=$('#heure'); if(hr&&hr.value) lines.push('Heure souhaitée : '+hr.value);
       var msg=lines.join('\n');
       $('#summary').textContent=msg;
       $('#waSend').setAttribute('href','https://wa.me/2250546433386?text='+encodeURIComponent(msg));
