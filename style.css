@@ -1098,3 +1098,4 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .cal-sel{align-self:flex-start;width:fit-content}
 #result{display:none!important}
 .slot-tab{font-size:.78rem;padding:0 2px}
+.fab .wa{background:#0F4C81}.fab a.wa::after{content:"Rendez-vous"}
