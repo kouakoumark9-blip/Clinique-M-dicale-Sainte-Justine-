@@ -1052,3 +1052,4 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 
 .brand-mark{border-radius:50%;object-fit:cover;background:#fff}
 .header .brand-mark{width:66px;height:66px}@media (max-width:639px){.header .brand-mark{width:58px;height:58px}}
+.header .wrap{min-height:104px}.header .brand-mark{width:90px;height:90px}@media (max-width:639px){.header .wrap{min-height:84px}.header .brand-mark{width:70px;height:70px}}
